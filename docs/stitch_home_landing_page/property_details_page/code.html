@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>OffMarketXchange - Property Details</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#2563EB",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#111621",
+                        "neutral-gray": "#6B7280",
+                        "light-gray": "#F3F4F6",
+                        "dark-gray": "#111827",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-dark-gray dark:text-light-gray">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<!-- TopNavBar -->
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-light-gray dark:border-dark-gray/20 px-4 sm:px-6 lg:px-8 py-3 bg-white dark:bg-dark-gray/50 sticky top-0 z-50 shadow-sm">
+<div class="flex items-center gap-8">
+<div class="flex items-center gap-2 text-dark-gray dark:text-white">
+<div class="size-8 text-primary">
+<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M39.475 21.6262C40.358 21.4363 40.6863 21.5589 40.7581 21.5934C40.7876 21.655 40.8547 21.857 40.8082 22.3336C40.7408 23.0255 40.4502 24.0046 39.8572 25.2301C38.6799 27.6631 36.5085 30.6631 33.5858 33.5858C30.6631 36.5085 27.6632 38.6799 25.2301 39.8572C24.0046 40.4502 23.0255 40.7407 22.3336 40.8082C21.8571 40.8547 21.6551 40.7875 21.5934 40.7581C21.5589 40.6863 21.4363 40.358 21.6262 39.475C21.8562 38.4054 22.4689 36.9657 23.5038 35.2817C24.7575 33.2417 26.5497 30.9744 28.7621 28.762C30.9744 26.5497 33.2417 24.7574 35.2817 23.5037C36.9657 22.4689 38.4054 21.8562 39.475 21.6262ZM4.41189 29.2403L18.7597 43.5881C19.8813 44.7097 21.4027 44.9179 22.7217 44.7893C24.0585 44.659 25.5148 44.1631 26.9723 43.4579C29.9052 42.0387 33.2618 39.5667 36.4142 36.4142C39.5667 33.2618 42.0387 29.9052 43.4579 26.9723C44.1631 25.5148 44.659 24.0585 44.7893 22.7217C44.9179 21.4027 44.7097 19.8813 43.5881 18.7597L29.2403 4.41187C27.8527 3.02428 25.8765 3.02573 24.2861 3.36776C22.6081 3.72863 20.7334 4.58419 18.8396 5.74801C16.4978 7.18716 13.9881 9.18353 11.5858 11.5858C9.18354 13.988 7.18717 16.4978 5.74802 18.8396C4.58421 20.7334 3.72865 22.6081 3.36778 24.2861C3.02574 25.8765 3.02429 27.8527 4.41189 29.2403Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+</div>
+<h2 class="text-dark-gray dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]">OffMarketXchange</h2>
+</div>
+</div>
+<div class="hidden md:flex items-center gap-9">
+<a class="text-dark-gray dark:text-white text-sm font-medium leading-normal" href="#">Dashboard</a>
+<a class="text-primary dark:text-primary text-sm font-bold leading-normal" href="#">Listings</a>
+<a class="text-dark-gray dark:text-white text-sm font-medium leading-normal" href="#">My Properties</a>
+<a class="text-dark-gray dark:text-white text-sm font-medium leading-normal" href="#">News</a>
+</div>
+<div class="flex flex-1 justify-end gap-2 items-center">
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] hover:bg-primary/90 transition-colors">
+<span class="truncate">Add Listing</span>
+</button>
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 bg-light-gray dark:bg-dark-gray/30 text-dark-gray dark:text-white gap-2 text-sm font-bold leading-normal tracking-[0.015em] min-w-0 px-2.5 hover:bg-light-gray/80 dark:hover:bg-dark-gray/50 transition-colors">
+<span class="material-symbols-outlined text-xl">notifications</span>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="User profile picture" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCkQjP2O4evGilWSp0nAsWnulhuR-b_fDL5nUGbmCfhblohaR_-8-3xJh9AvEZ1oshEtAIOO2kOXQ52dyED9bsuL9wGGl1e8xN1ZaChwkzk-nk9swobZRD3uX5oL0fkLfEYq-jwje7pY_mF5ebMLvyIW4C2t--xRS0_K05Ta3W1WbOM73RTllcAxuIeFPFQFKp7FRXUlHYUoAwOpBXw35EmtYujIpFSKW-Zwjc6jOYxLbaY6TkiaJiiN8Md9MQRWUAjziQvEiZuOmc");'></div>
+</div>
+</header>
+<main class="layout-container flex h-full grow flex-col">
+<div class="flex flex-1 justify-center py-5">
+<div class="layout-content-container flex flex-col w-full max-w-7xl px-4 sm:px-6 lg:px-8">
+<!-- Breadcrumbs -->
+<div class="flex flex-wrap gap-2 p-4">
+<a class="text-neutral-gray dark:text-neutral-gray text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">Home</a>
+<span class="text-neutral-gray dark:text-neutral-gray text-sm font-medium leading-normal">/</span>
+<a class="text-neutral-gray dark:text-neutral-gray text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">Listings</a>
+<span class="text-neutral-gray dark:text-neutral-gray text-sm font-medium leading-normal">/</span>
+<span class="text-dark-gray dark:text-white text-sm font-medium leading-normal">Prime Downtown Commercial Space</span>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-5 gap-8 mt-4">
+<!-- Left Column: Image Gallery -->
+<div class="lg:col-span-3">
+<div class="flex flex-col gap-4">
+<div class="w-full aspect-video rounded-xl bg-center bg-no-repeat bg-cover shadow-sm" data-alt="Main view of the commercial property exterior" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDhNWdPimkanikAZKHZnyG2S4HwJ_EvgrdjzOXfacrzSz0__9bYhXwIDqUDCYGDESYdO3NEhyLjL1d-vSi1B6XAmZl5u3RkTJvGS1Q7U9QfqWdjYZhOddbQid4qT-OFaCTha0plu1yeASpt58Hmu2dVBA0fIvMaZ47Y4QfuaLrlOL3Vr6X-mWhLQZrseZLCR8uCqlcN3qHIzHUdwpukw2uzycwfpjMDOn5prRqqn4NDYb13n6J_5ZdGeFMAFdeu__H_f-BBV6Qn5Fw");'></div>
+<div class="grid grid-cols-5 gap-4">
+<div class="w-full bg-center bg-no-repeat bg-cover aspect-square rounded-lg cursor-pointer opacity-50" data-alt="Interior office space" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCs5TtNBDzAJk2UulhMlH3bJ1KX4Z6XBXkVk7eiofbzX4qfhY9lDVD0iNZwgKREMRHOKE7M8Vuet3_0MN0Hu42JnnlkF8JGHJvX3DUF1IgWGPngrrYokYU8QiUnhYRYQEs5rKAeC_M92dKeUsiwRRBmV9zn5Gwa3bYvSeqdpwTb9jfgE4mDldJo9c76VWD0wldZBGy1GWEvhQMtR7rKHbdPWh9anjeGW_IwKURbs5p5ghaV6dtl_9L3GR97FI8qvpyAANfh32GzJa4");'></div>
+<div class="w-full bg-center bg-no-repeat bg-cover aspect-square rounded-lg cursor-pointer ring-2 ring-primary" data-alt="Building lobby" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCYmmidyL-i27zS2ZPIIiTkscVkFUPjgc6Eu-vk-qmj7W15z-2jlReisM9ftZqKZMBwp95rb6EMPywfu3LmjL89o1Qof9lOqpdK_T6FjBI_B8E_jyJIEL41iM-kOZY1J1gS6Xn6kNr7_Er7ZEwZIaFPnxg9L59obdpteQhWR5hXWqbHNzbQpjiNc4cfd_FKD18ocSqtZVmJfN1Ihk8wGGoiPLyfTpG5TYwAtX6I5U86GE7gPe1dtVjNr9saJ92qav2XINl-MU9EzQs");'></div>
+<div class="w-full bg-center bg-no-repeat bg-cover aspect-square rounded-lg cursor-pointer opacity-50" data-alt="Conference room" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCudstntSfPu-JXVP7OhezlJxRprIG3S0rZ0qd0ugEZ8ZjmU7U9BbGeVwW-s-siikU6ziLEwNguzziFfBf8TvaQ1CJyXuU19SkD4X35RisIynAeS6cz3dNuMGEWIcc--YfnT-Adhv-myxQ1ovTkUPOuCktE1uVDBYICuFeBblqb-kK1VoJFzIcUhcXHgWttlNtw73Bua0PVWGDMiFoQdhEWDQgNISrfyP7sEknR2ZnFS2ByB4G0RfLWELmOtWupWnYuHCW5Z13Y9ck");'></div>
+<div class="w-full bg-center bg-no-repeat bg-cover aspect-square rounded-lg cursor-pointer opacity-50" data-alt="Exterior aerial view" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCvuhpfW8q8XAgJjqwV38qrDqnmFT5cTnbjSU8D4faK9z2gNOWxwYVxn6PPIMyv2AZ00zDcV_YJZSdjPYwhk96yHexjH-_F8_SWS3v3gLVumD-r_i6Z8kqIgIDjpHiDhjyns8zpmmukM53vzQYe9IDtMAMzo8PkZ1-0vMibzTvr1QFaS0BRl5qlqSYod0QHcLauZB7cYKsUzUl0Y06xlN2MJeRRcMmD_q0nodwkD3Aklh2PYcAtXAiYtI0ovZuE2YNrO1cdjxUon0k");'></div>
+<div class="w-full bg-center bg-no-repeat bg-cover aspect-square rounded-lg cursor-pointer opacity-50 flex items-center justify-center bg-dark-gray/50 text-white font-bold text-lg" data-alt="View all photos" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDhydXTAxTIuqXJB6y828s-vtYQyKA3LQkQoCcZlv8fOJ5Z04UqLlsVUwa2wfA2iwyUPyaihpl6HI1sOIDHixJthCjwoRv68YTF8Qpvi6-Ck6awhhq40xf0XZEbiaV4711-RiaZ2A6lGtqCCG9WbMTlJ1WKUGCNy61kEjn520khplV2dmCotOBgUf4M8h8FAX7OOxS1mHVRPfMXmvCvt7CcMA5VJL8RHMPtMmdhHmn12dlVNVdjOu2jtGWaHiCwzfhjNeyzHGpwh9s");'>+12</div>
+</div>
+</div>
+</div>
+<!-- Right Column: Property Details -->
+<div class="lg:col-span-2">
+<div class="sticky top-24">
+<div class="flex flex-col gap-6 bg-white dark:bg-dark-gray/50 p-6 rounded-xl shadow-sm">
+<div class="flex flex-col gap-2">
+<p class="text-3xl font-black leading-tight tracking-[-0.033em] text-dark-gray dark:text-white">Prime Downtown Commercial Space</p>
+<p class="text-neutral-gray dark:text-neutral-gray text-base font-normal leading-normal">123 Market Street, San Francisco, CA 94103</p>
+<h1 class="text-primary tracking-light text-4xl font-bold leading-tight pt-2">$5,250,000</h1>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4 border-y border-light-gray dark:border-dark-gray/20 py-4">
+<div class="flex flex-col items-start gap-1">
+<span class="text-xs text-neutral-gray dark:text-neutral-gray">Beds</span>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-lg text-primary">bed</span>
+<span class="text-sm font-semibold">4</span>
+</div>
+</div>
+<div class="flex flex-col items-start gap-1">
+<span class="text-xs text-neutral-gray dark:text-neutral-gray">Baths</span>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-lg text-primary">shower</span>
+<span class="text-sm font-semibold">3</span>
+</div>
+</div>
+<div class="flex flex-col items-start gap-1">
+<span class="text-xs text-neutral-gray dark:text-neutral-gray">Sq. Ft.</span>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-lg text-primary">square_foot</span>
+<span class="text-sm font-semibold">5,280</span>
+</div>
+</div>
+<div class="flex flex-col items-start gap-1">
+<span class="text-xs text-neutral-gray dark:text-neutral-gray">Status</span>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-lg text-primary">check_circle</span>
+<span class="text-sm font-semibold">Active</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col sm:flex-row gap-3">
+<button class="flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-6 bg-primary text-white text-base font-bold tracking-wide hover:bg-primary/90 transition-colors">Contact Broker</button>
+<button class="flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-6 bg-light-gray dark:bg-dark-gray/30 text-dark-gray dark:text-white text-base font-bold tracking-wide hover:bg-light-gray/80 dark:hover:bg-dark-gray/50 transition-colors">Request Tour</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Bottom Sections (spanning under left column on large screens) -->
+<div class="lg:col-span-3 mt-8 lg:mt-0">
+<div class="flex flex-col gap-8">
+<!-- Description Section -->
+<div class="p-6 bg-white dark:bg-dark-gray/50 rounded-xl shadow-sm">
+<h3 class="text-xl font-bold text-dark-gray dark:text-white mb-4">Description</h3>
+<p class="text-neutral-gray dark:text-neutral-gray/90 text-base leading-relaxed">
+                                        Discover an exceptional investment opportunity in the heart of San Francisco's bustling financial district. This prime commercial space at 123 Market Street offers over 5,000 sq. ft. of versatile office and retail potential. Featuring modern amenities, high foot traffic, and unparalleled access to public transportation, this property is ideal for a flagship store, corporate headquarters, or a high-end professional services firm. The interior boasts an open floor plan, high ceilings, and large windows that flood the space with natural light, creating an inviting and productive environment.
+                                    </p>
+</div>
+<!-- Features Section -->
+<div class="p-6 bg-white dark:bg-dark-gray/50 rounded-xl shadow-sm">
+<h3 class="text-xl font-bold text-dark-gray dark:text-white mb-4">Features &amp; Amenities</h3>
+<div class="grid grid-cols-2 sm:grid-cols-3 gap-4">
+<div class="flex items-center gap-2 text-dark-gray dark:text-white"><span class="material-symbols-outlined text-primary">hvac</span><span>Central HVAC</span></div>
+<div class="flex items-center gap-2 text-dark-gray dark:text-white"><span class="material-symbols-outlined text-primary">local_parking</span><span>On-site Parking</span></div>
+<div class="flex items-center gap-2 text-dark-gray dark:text-white"><span class="material-symbols-outlined text-primary">elevator</span><span>Elevator Access</span></div>
+<div class="flex items-center gap-2 text-dark-gray dark:text-white"><span class="material-symbols-outlined text-primary">security</span><span>24/7 Security</span></div>
+<div class="flex items-center gap-2 text-dark-gray dark:text-white"><span class="material-symbols-outlined text-primary">fiber_smart_record</span><span>Fiber Optic Internet</span></div>
+<div class="flex items-center gap-2 text-dark-gray dark:text-white"><span class="material-symbols-outlined text-primary">meeting_room</span><span>Conference Rooms</span></div>
+<div class="flex items-center gap-2 text-dark-gray dark:text-white"><span class="material-symbols-outlined text-primary">kitchen</span><span>Full Kitchenette</span></div>
+<div class="flex items-center gap-2 text-dark-gray dark:text-white"><span class="material-symbols-outlined text-primary">balcony</span><span>Private Balcony</span></div>
+<div class="flex items-center gap-2 text-dark-gray dark:text-white"><span class="material-symbols-outlined text-primary">storefront</span><span>High-Visibility Frontage</span></div>
+</div>
+</div>
+<!-- Location/Map Section -->
+<div class="p-6 bg-white dark:bg-dark-gray/50 rounded-xl shadow-sm">
+<h3 class="text-xl font-bold text-dark-gray dark:text-white mb-4">Location</h3>
+<div class="aspect-video w-full rounded-lg bg-cover bg-center" data-alt="Map showing the location of the property in downtown San Francisco" data-location="San Francisco" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAiDei3Eac6ji23dn07BAkVIhdibuKFc6-FlMHHXwMNDWNwB1Dq5RDhkdcpzPbVr_t7ud-3SmypyHjrNIJ75A_3fwRD9YRA3EfNPfkuAnRZ3PsKIQ85O_xeCtxnPKKl-NJTwhKGSCjxQuF-OH1eV-ikpjxmC2IjMrLL_jLdyhbDYYw-c6gwrO9OtV2py3-lnCeU-ceF84-kUpj1pArhuktYtzG_Vd0ijxo9HQBVRPKm77VxB6x6SalPKJBoHw1RnbIKWHQsreuw1t8'); background-color: #e0e0e0;">
+<!-- Placeholder for an interactive map. An image is used for static rendering. -->
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Related Properties Section -->
+<div class="mt-16">
+<h2 class="text-2xl font-bold text-dark-gray dark:text-white mb-6">Related Properties</h2>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Related Property Card 1 -->
+<div class="bg-white dark:bg-dark-gray/50 rounded-xl overflow-hidden shadow-sm hover:shadow-lg transition-shadow duration-300">
+<div class="w-full h-48 bg-cover bg-center" data-alt="Modern office building exterior" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuByXYrAZ_0E49DnKGbfSWoxK0IY_L0kUoDPq5a8pjuEH6yP7LRdUnIpBiKaWBhkfKXSx8LYFt7Uasr9aIi5uy3CdND781uJ39Vt5QLWbcIQk52J0Kd5IPITCcxgdZE75VpOn8w7Gbf0N1V2Zsv0ly1gDWrP8FHm-V3wLURVg4CX8NtZasmtVA6Kp3DsEy9wr6T-AfeoWmJF5M2nwjdOWfrzdijelL-rxxIN6SHkqTaK2k0dW00vvoWtOsj2UHebFXE9Qo3cPqPOiqo')"></div>
+<div class="p-4">
+<h4 class="font-bold text-lg text-dark-gray dark:text-white">Bayfront Tech Hub</h4>
+<p class="text-sm text-neutral-gray dark:text-neutral-gray mb-2">456 Embarcadero, SF</p>
+<p class="font-semibold text-primary">$4,800,000</p>
+<div class="flex items-center text-sm text-neutral-gray dark:text-neutral-gray/90 mt-2 gap-4">
+<span>4,500 sqft</span>
+<span>·</span>
+<span>Office</span>
+</div>
+</div>
+</div>
+<!-- Related Property Card 2 -->
+<div class="bg-white dark:bg-dark-gray/50 rounded-xl overflow-hidden shadow-sm hover:shadow-lg transition-shadow duration-300">
+<div class="w-full h-48 bg-cover bg-center" data-alt="Retail storefront on a busy street" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAQw3gCiwlPouIr_oPmzzaH2PnH1vHR4AS7IbFtd2byahRBp0UySBnWywrM6RkGHQ8qBGIwXR2fqxwem5ZcV9Q-xqC8YciGi0KETVNRz4KSU6XH8xwheKxsqMRMRLckRJvF3YKzKV_Oxz-_DjJe0FjEb6kgZr1_Fkc2CY4ZhFyGJSwywZpNXFbovRWXJloORXfRfp6rqDNUqpdgm9ECL60GwKpNvcXRSGdRXvTwgR1C7-v3LhlHDXV3nKWZ2dWiGCx8huQwVDqL2Ew')"></div>
+<div class="p-4">
+<h4 class="font-bold text-lg text-dark-gray dark:text-white">Mission Retail Gem</h4>
+<p class="text-sm text-neutral-gray dark:text-neutral-gray mb-2">789 Valencia St, SF</p>
+<p class="font-semibold text-primary">$3,150,000</p>
+<div class="flex items-center text-sm text-neutral-gray dark:text-neutral-gray/90 mt-2 gap-4">
+<span>2,800 sqft</span>
+<span>·</span>
+<span>Retail</span>
+</div>
+</div>
+</div>
+<!-- Related Property Card 3 -->
+<div class="bg-white dark:bg-dark-gray/50 rounded-xl overflow-hidden shadow-sm hover:shadow-lg transition-shadow duration-300">
+<div class="w-full h-48 bg-cover bg-center" data-alt="Sleek industrial warehouse space" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAGdThQj2S74wk_pM0WQJs_nbhyAVOH68xkmso1I_7hHXrvfVoFQEqFYwUmjOqEk3XzGlLFs40h6Ku8zzSDvbZNPOMR6aUQM7O2VloG9Znn1cCHS51Rk61NN_HRNNLKapzdXW9SSYxLAXSM8q7qNdqqTUlC1JR2L34WoZebqEjYkJ0pT_l388EQ6AqtS07r3ytQE04-75Hjky68bUAQvBFyMT2ETJVr5QxcMLY2ygGljpSRT52U2TI-KI6-804WaMtMsE3SEHBLIQI')"></div>
+<div class="p-4">
+<h4 class="font-bold text-lg text-dark-gray dark:text-white">SOMA Industrial Loft</h4>
+<p class="text-sm text-neutral-gray dark:text-neutral-gray mb-2">101 Howard St, SF</p>
+<p class="font-semibold text-primary">$6,500,000</p>
+<div class="flex items-center text-sm text-neutral-gray dark:text-neutral-gray/90 mt-2 gap-4">
+<span>8,000 sqft</span>
+<span>·</span>
+<span>Industrial</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+</body></html>

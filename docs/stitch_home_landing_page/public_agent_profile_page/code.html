@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Agent Profile - OffMarketXchange</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#2563EB",
+            "background-light": "#F8FAFC",
+            "background-dark": "#0F172A",
+            "slate-900": "#0F172A",
+            "slate-600": "#475569",
+            "slate-400": "#94A3B8",
+            "slate-200": "#E2E8F0",
+            "slate-100": "#F1F5F9",
+            "amber-400": "#FBBF24"
+          },
+          fontFamily: {
+            "display": ["Inter", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.5rem",
+            "lg": "0.75rem",
+            "xl": "1rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<!-- Top Navigation Bar -->
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-slate-200 dark:border-slate-800 px-6 md:px-10 py-3 bg-white dark:bg-slate-900 sticky top-0 z-50">
+<div class="flex items-center gap-8">
+<div class="flex items-center gap-3 text-slate-900 dark:text-white">
+<div class="size-6 text-primary">
+<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M39.475 21.6262C40.358 21.4363 40.6863 21.5589 40.7581 21.5934C40.7876 21.655 40.8547 21.857 40.8082 22.3336C40.7408 23.0255 40.4502 24.0046 39.8572 25.2301C38.6799 27.6631 36.5085 30.6631 33.5858 33.5858C30.6631 36.5085 27.6632 38.6799 25.2301 39.8572C24.0046 40.4502 23.0255 40.7407 22.3336 40.8082C21.8571 40.8547 21.6551 40.7875 21.5934 40.7581C21.5589 40.6863 21.4363 40.358 21.6262 39.475C21.8562 38.4054 22.4689 36.9657 23.5038 35.2817C24.7575 33.2417 26.5497 30.9744 28.7621 28.762C30.9744 26.5497 33.2417 24.7574 35.2817 23.5037C36.9657 22.4689 38.4054 21.8562 39.475 21.6262ZM4.41189 29.2403L18.7597 43.5881C19.8813 44.7097 21.4027 44.9179 22.7217 44.7893C24.0585 44.659 25.5148 44.1631 26.9723 43.4579C29.9052 42.0387 33.2618 39.5667 36.4142 36.4142C39.5667 33.2618 42.0387 29.9052 43.4579 26.9723C44.1631 25.5148 44.659 24.0585 44.7893 22.7217C44.9179 21.4027 44.7097 19.8813 43.5881 18.7597L29.2403 4.41187C27.8527 3.02428 25.8765 3.02573 24.2861 3.36776C22.6081 3.72863 20.7334 4.58419 18.8396 5.74801C16.4978 7.18716 13.9881 9.18353 11.5858 11.5858C9.18354 13.988 7.18717 16.4978 5.74802 18.8396C4.58421 20.7334 3.72865 22.6081 3.36778 24.2861C3.02574 25.8765 3.02429 27.8527 4.41189 29.2403Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+</div>
+<h2 class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]">OffMarketXchange</h2>
+</div>
+<div class="hidden lg:flex items-center gap-9">
+<a class="text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-primary text-sm font-medium leading-normal" href="#">Home</a>
+<a class="text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-primary text-sm font-medium leading-normal" href="#">Properties</a>
+<a class="text-primary text-sm font-bold leading-normal" href="#">Agents</a>
+<a class="text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-primary text-sm font-medium leading-normal" href="#">News</a>
+</div>
+</div>
+<div class="flex flex-1 justify-end gap-2 items-center">
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Login</span>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="User profile picture" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDhHcQka3x7w_yE_KM577ONTaA4a2EC66zSsaU1q8e6T9cCAdN7g8bgWTAb5N4aTA-QqmZS5wqpNo9OgpcpoXs_vmXTtlR1VC_qOgNJjsuTT7cqg6Gn-saUpQmoDP2Q03r-nAuRZI92NG4BZ3ned1fcjBdNTuWosVD86KJRWfWnvPe7p9gw1qGa8VL-du6P54ZEoFn-6REdzcvTcXqgJRF2GHHt1BJqfGwake963I22TnQf4SfTQOA-MWcrH88WjAzkKe1xsjgCiso");'></div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-1 w-full max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 md:py-12">
+<div class="flex flex-col gap-10">
+<!-- Agent Profile Header Card -->
+<section class="p-6 md:p-8 bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 @container">
+<div class="flex w-full flex-col gap-6 @[580px]:flex-row @[580px]:justify-between">
+<div class="flex flex-col sm:flex-row gap-6">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-32 w-32 min-w-32" data-alt="Profile picture of Alexandria Thompson" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC2prRDqgyxrucrVIkesqU694B-8ek-C9lPkfgyCZn1jUAifgeM8Of-BTIfashVmgd5DURVABM6UgUPvo88uqjWyuJdvEsujxta_L-LCAxwhsNRPFlo60qZ69uRnG0qEcI49xeh5kQg2jyxTkfUvlepzuc_NLhoLNImggET_-o3kgcwAuw1EQ7aA_Z1kW9AzTP2yrZapE0VJkLXu8W_U_1UPHEtsjUKyBP31K6HD-bFPPhiz7c6GTEHyR_Q7mF2XGShNLuFx7RVCuE");'></div>
+<div class="flex flex-col justify-center gap-3">
+<div class="flex items-center gap-2">
+<h1 class="text-slate-900 dark:text-white text-2xl md:text-3xl font-bold leading-tight tracking-[-0.015em]">Alexandria Thompson</h1>
+<span class="material-symbols-outlined text-primary text-2xl" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+<p class="text-slate-600 dark:text-slate-300 text-base font-normal leading-normal max-w-xl">
+                  Senior Commercial Real Estate Broker at Apex Realty. Specializing in high-value commercial and industrial properties across the tri-state area.
+                </p>
+<div class="flex flex-wrap gap-2 pt-1">
+<div class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-slate-100 dark:bg-slate-800 px-3">
+<p class="text-slate-900 dark:text-slate-200 text-sm font-medium leading-normal">Commercial</p>
+</div>
+<div class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-slate-100 dark:bg-slate-800 px-3">
+<p class="text-slate-900 dark:text-slate-200 text-sm font-medium leading-normal">Luxury Residential</p>
+</div>
+<div class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-slate-100 dark:bg-slate-800 px-3">
+<p class="text-slate-900 dark:text-slate-200 text-sm font-medium leading-normal">Industrial Properties</p>
+</div>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-4 items-start @[580px]:items-end @[580px]:min-w-60">
+<div class="flex flex-wrap gap-x-8 gap-y-4">
+<div class="flex flex-col gap-1 items-start @[580px]:items-end">
+<p class="text-slate-900 dark:text-white text-4xl font-black leading-tight tracking-[-0.033em]">4.8</p>
+<div class="flex items-center gap-1">
+<div class="flex text-amber-400">
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">star_half</span>
+</div>
+<p class="text-slate-600 dark:text-slate-400 text-sm font-normal leading-normal">124 reviews</p>
+</div>
+</div>
+</div>
+<button class="flex w-full @[580px]:w-auto min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Contact Agent</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Featured Properties Section -->
+<section>
+<h2 class="text-slate-900 dark:text-white text-2xl font-bold leading-tight tracking-[-0.015em] px-2 pb-4">Featured Properties</h2>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Property Card 1 -->
+<div class="flex flex-col rounded-xl overflow-hidden bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 group">
+<div class="relative">
+<div class="bg-center bg-no-repeat aspect-[4/3] bg-cover" data-alt="Exterior view of a modern downtown office building" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC40tambW-odinGl7KgqOuUg_FGrOF7rnPOaDBQsA3dQN45BtYaGXBRqULELx7ywR026qzaTCqcdGXmG4RJLT7ssg7Pll6UsWu2RXtEn6dhKk7qKwTc8HdJ_YaSIupQcOPafqtRFn0SykNccxd9L3d2-fA1_kwGJvnhCv6HHbfPnQJBtKyZzXUI2USxla2eVC9Et9LUyvIDiex9dswWUQL1EEd66VTIGz4U2ZzFVga6idYuV2TI9VzcZ1IwWvCZkRaKp3BnP5A3YX0");'></div>
+<div class="absolute top-3 right-3 flex h-7 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary/20 backdrop-blur-sm px-3">
+<p class="text-primary text-xs font-bold leading-normal">FOR SALE</p>
+</div>
+</div>
+<div class="p-4 flex flex-col gap-2 flex-1">
+<h3 class="text-slate-900 dark:text-white text-lg font-bold leading-tight group-hover:text-primary">Downtown Corporate Center</h3>
+<p class="text-slate-600 dark:text-slate-300 text-sm font-normal">123 Business Rd, Metropolis, USA</p>
+<div class="flex-1"></div>
+<div class="flex justify-between items-baseline pt-2">
+<p class="text-primary text-xl font-bold">$12,500,000</p>
+<p class="text-slate-600 dark:text-slate-300 text-sm font-medium">15,000 sq. ft.</p>
+</div>
+</div>
+</div>
+<!-- Property Card 2 -->
+<div class="flex flex-col rounded-xl overflow-hidden bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 group">
+<div class="relative">
+<div class="bg-center bg-no-repeat aspect-[4/3] bg-cover" data-alt="Spacious industrial warehouse interior" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCsId4UFx8JEWSpO_Qzn5afiHWbGMg87uHezzcBQzJvQ_B62UE4IOhOlXBpm643vcTk48lHcJcOzpxHd6-SWbeEECWrvNCKqZwOTb-Q09zXTOI7VlQCofwABLgoAA2tTpVJSO5dha1ea4kiHivnejJDvGhsw6PDGmD3AfdWHVPgP3_uJCSX-CrXzG0D8djmVUg0NNHcNvNEDudCW6O3GmgfBF9ZiP9GXws398TUjQEZP249le6dKJh-uSlSWESh-k4hAZ_xEZ-nbK8");'></div>
+<div class="absolute top-3 right-3 flex h-7 shrink-0 items-center justify-center gap-x-2 rounded-full bg-slate-900/40 backdrop-blur-sm px-3">
+<p class="text-white text-xs font-bold leading-normal">OFF-MARKET</p>
+</div>
+</div>
+<div class="p-4 flex flex-col gap-2 flex-1">
+<h3 class="text-slate-900 dark:text-white text-lg font-bold leading-tight group-hover:text-primary">Skyline Industrial Park</h3>
+<p class="text-slate-600 dark:text-slate-300 text-sm font-normal">456 Factory Ln, Industrial City, USA</p>
+<div class="flex-1"></div>
+<div class="flex justify-between items-baseline pt-2">
+<p class="text-primary text-xl font-bold">Contact for Price</p>
+<p class="text-slate-600 dark:text-slate-300 text-sm font-medium">50,000 sq. ft.</p>
+</div>
+</div>
+</div>
+<!-- Property Card 3 -->
+<div class="flex flex-col rounded-xl overflow-hidden bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 group">
+<div class="relative">
+<div class="bg-center bg-no-repeat aspect-[4/3] bg-cover" data-alt="Luxury residential home with a pool" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDPKLkrtpLt_1TmiQGo1gg9wp71cWsp4nBrrMmge2UIIuDqtMvWEVUx09XXoMQ-_Q3K_s8a9tgXqCqfD_O7UIt8OS8ryf9hMF8uCQjfkKOeqLcuHowyffG6U52CknSO5Ip9pIm0ccURi2jP3YxCfzxV7jqL1-KpTJ5c--SpZVy8PcvQ79f5ihYJqyIxKoD8uaMCABBCnXMnwP9OeZ_3Qv_1jvDMu7QD7kiWgX0YpAg5N4kZ-LaioNsYFU4aCHg3vQ0SXW19MAdBtMc");'></div>
+<div class="absolute top-3 right-3 flex h-7 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary/20 backdrop-blur-sm px-3">
+<p class="text-primary text-xs font-bold leading-normal">FOR SALE</p>
+</div>
+</div>
+<div class="p-4 flex flex-col gap-2 flex-1">
+<h3 class="text-slate-900 dark:text-white text-lg font-bold leading-tight group-hover:text-primary">The Oakridge Estate</h3>
+<p class="text-slate-600 dark:text-slate-300 text-sm font-normal">789 Grand Ave, Suburbia, USA</p>
+<div class="flex-1"></div>
+<div class="flex justify-between items-baseline pt-2">
+<p class="text-primary text-xl font-bold">$4,200,000</p>
+<p class="text-slate-600 dark:text-slate-300 text-sm font-medium">6,500 sq. ft.</p>
+</div>
+</div>
+</div>
+<!-- Property Card 4 -->
+<div class="flex flex-col rounded-xl overflow-hidden bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 group">
+<div class="relative">
+<div class="bg-center bg-no-repeat aspect-[4/3] bg-cover" data-alt="Retail space on a city street" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA5WByqfPfgwL14ZjNFKlWsYS7LXlvDh0fYjoT9vgz3i3GLI9FYSezkpsllJ8vYKtRS_Juiyyma0fiALIGX1JyCYJZIZ-W7OqNAlNpsd3KQq_mWApgrWpihtxS08JuDUhmIsO8qV0S-rHARmx93dsD3gqKboP2o9OdEuoHFzy10oUMlQieSELQQZIOMCkRiLRZrYfbG_nWlB09GLGdEKr1Mkwr4CXJHZkqNefUiLzkBgQOjbYd6GD9I05_-TPcvPBl1e7kk_fCEx9U");'></div>
+<div class="absolute top-3 right-3 flex h-7 shrink-0 items-center justify-center gap-x-2 rounded-full bg-slate-900/40 backdrop-blur-sm px-3">
+<p class="text-white text-xs font-bold leading-normal">OFF-MARKET</p>
+</div>
+</div>
+<div class="p-4 flex flex-col gap-2 flex-1">
+<h3 class="text-slate-900 dark:text-white text-lg font-bold leading-tight group-hover:text-primary">Maple Street Retail</h3>
+<p class="text-slate-600 dark:text-slate-300 text-sm font-normal">246 Maple St, Townsville, USA</p>
+<div class="flex-1"></div>
+<div class="flex justify-between items-baseline pt-2">
+<p class="text-primary text-xl font-bold">$850,000</p>
+<p class="text-slate-600 dark:text-slate-300 text-sm font-medium">2,200 sq. ft.</p>
+</div>
+</div>
+</div>
+<!-- Property Card 5 -->
+<div class="flex flex-col rounded-xl overflow-hidden bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 group">
+<div class="relative">
+<div class="bg-center bg-no-repeat aspect-[4/3] bg-cover" data-alt="Multi-family apartment building" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCJQgiWwl6muOACEBSaMow3ErYaygEJ8_xqRNf9OFgYYykz5HElRCxqnjxwtco8GDoG5QWHEM7u4SyA8l3nXLyhKpj2XzwWNQx4OHN0_lPdWm_uaULQ0-EQeKiIm0HWmC6OWIlYmUDllUt7ZhJHEhXBDMQwwESZEwGOmP65VhtUjK3MKw766gOZpiFAUhQOkQU8uww3odw8gvcCs2LNR_qtS8qDQ_vkzyKqQgg8vUgbqPqCdpfbpLc115Mh6R_02dcQneonT2Bd-Ug");'></div>
+<div class="absolute top-3 right-3 flex h-7 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary/20 backdrop-blur-sm px-3">
+<p class="text-primary text-xs font-bold leading-normal">FOR SALE</p>
+</div>
+</div>
+<div class="p-4 flex flex-col gap-2 flex-1">
+<h3 class="text-slate-900 dark:text-white text-lg font-bold leading-tight group-hover:text-primary">The Lofts at Riverbend</h3>
+<p class="text-slate-600 dark:text-slate-300 text-sm font-normal">99 River Walk, Lakeside, USA</p>
+<div class="flex-1"></div>
+<div class="flex justify-between items-baseline pt-2">
+<p class="text-primary text-xl font-bold">$2,150,000</p>
+<p class="text-slate-600 dark:text-slate-300 text-sm font-medium">10 Units</p>
+</div>
+</div>
+</div>
+<!-- Property Card 6 -->
+<div class="flex flex-col rounded-xl overflow-hidden bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 group">
+<div class="relative">
+<div class="bg-center bg-no-repeat aspect-[4/3] bg-cover" data-alt="Land plot for development" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBCsyH6a2kdd5bQ_rQPQgVVSeSmNpjpX9LG81wNlia3WbxUVKE3W2RQgJn4KgwkjVr5-h25CsZTwty5PrxbIyrBfeBHBObIUqjWCNK-3NQqLidPvV91GEyB2hbBeY-jd4tpTj-1UQpSedaYlZj4LaU2FMxcDrM1h88-V9Gkuf5n_3Rda8RMqsg63o8r6rnkt5GN9lgVQsRY1TBjWssODHFTSgL5A2YNjAJBlWrRy8mNUTqdobY2cwr7WOMFA0COnshaNfzbBLNzbmg");'></div>
+<div class="absolute top-3 right-3 flex h-7 shrink-0 items-center justify-center gap-x-2 rounded-full bg-slate-900/40 backdrop-blur-sm px-3">
+<p class="text-white text-xs font-bold leading-normal">OFF-MARKET</p>
+</div>
+</div>
+<div class="p-4 flex flex-col gap-2 flex-1">
+<h3 class="text-slate-900 dark:text-white text-lg font-bold leading-tight group-hover:text-primary">Greenfield Development Plot</h3>
+<p class="text-slate-600 dark:text-slate-300 text-sm font-normal">County Road 5, Greenfield, USA</p>
+<div class="flex-1"></div>
+<div class="flex justify-between items-baseline pt-2">
+<p class="text-primary text-xl font-bold">Contact for Price</p>
+<p class="text-slate-600 dark:text-slate-300 text-sm font-medium">25 Acres</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+</main>
+</div>
+</body></html>

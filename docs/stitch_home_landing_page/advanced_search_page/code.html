@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>OffMarketXchange - Advanced Search</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24
+      }
+    </style>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#2563EB",
+              "background-light": "#F3F4F6",
+              "background-dark": "#11182C",
+              "primary-text": "#11182C",
+              "secondary-text": "#6B7280",
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark text-primary-text dark:text-gray-200">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root">
+<!-- Top Nav Bar -->
+<header class="sticky top-0 z-30 bg-white dark:bg-gray-900/80 backdrop-blur-sm border-b border-gray-200 dark:border-gray-800">
+<div class="max-w-screen-2xl mx-auto px-6 md:px-10">
+<div class="flex items-center justify-between whitespace-nowrap h-16">
+<div class="flex items-center gap-4 text-primary-text dark:text-white">
+<span class="material-symbols-outlined text-primary text-3xl">real_estate_agent</span>
+<h2 class="text-lg font-bold leading-tight tracking-[-0.015em]">OffMarketXchange</h2>
+</div>
+<div class="hidden md:flex items-center gap-9">
+<a class="text-sm font-medium leading-normal text-secondary-text dark:text-gray-300 hover:text-primary-text dark:hover:text-white" href="#">Dashboard</a>
+<a class="text-sm font-medium leading-normal text-primary-text dark:text-white" href="#">Search</a>
+<a class="text-sm font-medium leading-normal text-secondary-text dark:text-gray-300 hover:text-primary-text dark:hover:text-white" href="#">My Listings</a>
+<a class="text-sm font-medium leading-normal text-secondary-text dark:text-gray-300 hover:text-primary-text dark:hover:text-white" href="#">News</a>
+</div>
+<div class="flex items-center gap-2">
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Add Listing</span>
+</button>
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 bg-gray-100 dark:bg-gray-800 text-primary-text dark:text-gray-300 gap-2 text-sm font-bold leading-normal tracking-[0.015em] min-w-0 px-2.5">
+<span class="material-symbols-outlined text-xl">notifications</span>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="User profile picture" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDbVoCSNfY6RyqPWiNDqKrdjYwOr-zM86idADGzALbY9U0sBGdi19YnwvhycQpd-q0BaSp8Vs3N3pFIXX5qCsmsjMx1ynHw5OlXMPDMlxlxGb3LJQBVJOqYO4kLYKXrizWY46Y8CzFec0YUhiWjyHsL_v0rQdHskYMLhtb3O8JF4-ZO4nH52AbNih_3fiym7Diys8lAztxu2oG6X0WCnWnjyH_MNfGc77B2qgLGZU414zdcuiP7v-IuuNa-UkTY1qjuFu5T4ZIvTx0");'></div>
+</div>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="w-full max-w-screen-2xl mx-auto px-6 md:px-10 py-8">
+<div class="flex flex-col md:flex-row gap-8">
+<!-- Side Nav Bar / Filters -->
+<aside class="w-full md:w-80 lg:w-96 flex-shrink-0">
+<div class="sticky top-24 flex flex-col gap-6 bg-white dark:bg-gray-900 p-6 rounded-xl border border-gray-200 dark:border-gray-800">
+<div class="flex items-center justify-between">
+<h2 class="text-primary-text dark:text-white text-xl font-semibold leading-normal">Advanced Search Filters</h2>
+<button class="text-primary text-sm font-medium">Reset</button>
+</div>
+<div class="space-y-6">
+<!-- Location -->
+<div>
+<label class="flex flex-col">
+<p class="text-primary-text dark:text-white text-base font-medium leading-normal pb-2">Location</p>
+<div class="flex w-full flex-1 items-stretch rounded-lg">
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-primary-text dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-800 focus:border-primary h-12 placeholder:text-secondary-text p-3 text-sm font-normal leading-normal" placeholder="Enter city, zip code, address..." value=""/>
+</div>
+</label>
+</div>
+<!-- Price Range -->
+<div>
+<p class="text-primary-text dark:text-white text-base font-medium leading-normal pb-2">Price Range</p>
+<div class="flex h-[38px] w-full pt-1.5">
+<div class="flex h-1.5 w-full items-center rounded-full bg-gray-200 dark:bg-gray-700">
+<div class="w-[20%]"></div>
+<div class="relative">
+<div class="absolute -translate-x-1/2 -top-2 flex flex-col items-center gap-2 cursor-pointer">
+<div class="size-4 rounded-full bg-primary ring-2 ring-white dark:ring-gray-900"></div>
+<p class="text-secondary-text dark:text-gray-300 text-xs font-medium leading-normal whitespace-nowrap">$500,000</p>
+</div>
+</div>
+<div class="h-1.5 flex-1 rounded-full bg-primary"></div>
+<div class="relative">
+<div class="absolute -translate-x-1/2 -top-2 flex flex-col items-center gap-2 cursor-pointer">
+<div class="size-4 rounded-full bg-primary ring-2 ring-white dark:ring-gray-900"></div>
+<p class="text-secondary-text dark:text-gray-300 text-xs font-medium leading-normal whitespace-nowrap">$5,000,000</p>
+</div>
+</div>
+<div class="w-[10%]"></div>
+</div>
+</div>
+</div>
+<!-- Property Type -->
+<div>
+<p class="text-primary-text dark:text-white text-base font-medium leading-normal pb-3">Property Type</p>
+<div class="grid grid-cols-2 gap-2">
+<label class="flex items-center gap-2 p-2 rounded-md hover:bg-gray-100 dark:hover:bg-gray-800 cursor-pointer">
+<input checked="" class="form-checkbox rounded text-primary focus:ring-primary/50" type="checkbox"/>
+<span class="text-sm">Multifamily</span>
+</label>
+<label class="flex items-center gap-2 p-2 rounded-md hover:bg-gray-100 dark:hover:bg-gray-800 cursor-pointer">
+<input class="form-checkbox rounded text-primary focus:ring-primary/50" type="checkbox"/>
+<span class="text-sm">Retail</span>
+</label>
+<label class="flex items-center gap-2 p-2 rounded-md hover:bg-gray-100 dark:hover:bg-gray-800 cursor-pointer">
+<input class="form-checkbox rounded text-primary focus:ring-primary/50" type="checkbox"/>
+<span class="text-sm">Office</span>
+</label>
+<label class="flex items-center gap-2 p-2 rounded-md hover:bg-gray-100 dark:hover:bg-gray-800 cursor-pointer">
+<input class="form-checkbox rounded text-primary focus:ring-primary/50" type="checkbox"/>
+<span class="text-sm">Industrial</span>
+</label>
+</div>
+</div>
+<!-- Beds & Baths -->
+<div>
+<p class="text-primary-text dark:text-white text-base font-medium leading-normal pb-3">Beds &amp; Baths</p>
+<div class="space-y-3">
+<div class="grid grid-cols-5 gap-1 bg-gray-100 dark:bg-gray-800 p-1 rounded-lg">
+<button class="px-2 py-1.5 text-sm rounded-md bg-white dark:bg-gray-700 text-primary-text dark:text-white font-medium shadow-sm">Any</button>
+<button class="px-2 py-1.5 text-sm rounded-md text-secondary-text dark:text-gray-300">1+</button>
+<button class="px-2 py-1.5 text-sm rounded-md text-secondary-text dark:text-gray-300">2+</button>
+<button class="px-2 py-1.5 text-sm rounded-md text-secondary-text dark:text-gray-300">3+</button>
+<button class="px-2 py-1.5 text-sm rounded-md text-secondary-text dark:text-gray-300">4+</button>
+</div>
+<div class="grid grid-cols-5 gap-1 bg-gray-100 dark:bg-gray-800 p-1 rounded-lg">
+<button class="px-2 py-1.5 text-sm rounded-md text-secondary-text dark:text-gray-300">Any</button>
+<button class="px-2 py-1.5 text-sm rounded-md text-secondary-text dark:text-gray-300">1+</button>
+<button class="px-2 py-1.5 text-sm rounded-md text-secondary-text dark:text-gray-300">2+</button>
+<button class="px-2 py-1.5 text-sm rounded-md bg-white dark:bg-gray-700 text-primary-text dark:text-white font-medium shadow-sm">3+</button>
+<button class="px-2 py-1.5 text-sm rounded-md text-secondary-text dark:text-gray-300">4+</button>
+</div>
+</div>
+</div>
+<!-- Property Status -->
+<div>
+<p class="text-primary-text dark:text-white text-base font-medium leading-normal pb-3">Status</p>
+<div class="flex flex-col gap-2">
+<label class="flex items-center gap-2 p-2 rounded-md hover:bg-gray-100 dark:hover:bg-gray-800 cursor-pointer">
+<input checked="" class="form-checkbox rounded text-primary focus:ring-primary/50" type="checkbox"/>
+<span class="text-sm">Active</span>
+</label>
+<label class="flex items-center gap-2 p-2 rounded-md hover:bg-gray-100 dark:hover:bg-gray-800 cursor-pointer">
+<input class="form-checkbox rounded text-primary focus:ring-primary/50" type="checkbox"/>
+<span class="text-sm">Under Contract</span>
+</label>
+<label class="flex items-center gap-2 p-2 rounded-md hover:bg-gray-100 dark:hover:bg-gray-800 cursor-pointer">
+<input class="form-checkbox rounded text-primary focus:ring-primary/50" disabled="" type="checkbox"/>
+<span class="text-sm text-gray-400 dark:text-gray-600">Sold</span>
+</label>
+</div>
+</div>
+</div>
+<button class="w-full flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-4 bg-primary text-white text-base font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Apply Filters</span>
+</button>
+</div>
+</aside>
+<!-- Search Results -->
+<div class="flex-1">
+<!-- Header Bar -->
+<div class="flex flex-col sm:flex-row items-center justify-between mb-6 gap-4">
+<p class="text-primary-text dark:text-white font-semibold">Showing 72 results</p>
+<div class="flex items-center gap-2">
+<label class="text-sm text-secondary-text dark:text-gray-300" for="sort">Sort by:</label>
+<select class="form-select w-48 text-sm rounded-lg border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-800 focus:border-primary focus:ring-primary/50" id="sort">
+<option>Price (High-Low)</option>
+<option>Price (Low-High)</option>
+<option>Newest</option>
+<option>Square Feet</option>
+</select>
+</div>
+</div>
+<!-- Property Cards Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-2 xl:grid-cols-3 gap-6">
+<!-- Card 1 -->
+<div class="bg-white dark:bg-gray-900 rounded-xl border border-gray-200 dark:border-gray-800 overflow-hidden shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+<div class="relative">
+<div class="bg-center bg-no-repeat aspect-[16/10] bg-cover" data-alt="Exterior view of a modern apartment building" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAluJieCAOm0OXOuFi10Xhdu2p80B-uNTewdOujjWI4oRfMV5tE9Q5j8pp3aa3KYNjIxmoDFDqhqPCOH7HfbpVt2FAl21KfOD2x1QqLL6Nalj8QWTHfhSwR1CP-ybh5d9zYBleP1WhS2h5Y8Re3cIfHGTlKOP0x1Yd6lKHSSH6AZshKBhy7qNr65H25VuseDdHo7j9hUCQ5E9GXnJbbObmhSMSJi-JdLkcjKJ3eJ0-7vYmZF7ov3rPpZS_K7xWhQ0_0KtpjzTb_-5Y')"></div>
+<div class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-green-100 text-green-800 text-xs font-semibold">Active</div>
+</div>
+<div class="p-4 space-y-3">
+<div class="flex justify-between items-start">
+<div>
+<p class="text-sm text-secondary-text dark:text-gray-400">Multifamily</p>
+<p class="text-xl font-bold text-primary-text dark:text-white">$3,200,000</p>
+</div>
+<button class="text-secondary-text dark:text-gray-400 hover:text-primary"><span class="material-symbols-outlined">favorite_border</span></button>
+</div>
+<p class="text-primary-text dark:text-gray-300">123 Main Street, San Francisco, CA 94105</p>
+<div class="flex items-center gap-4 text-sm text-secondary-text dark:text-gray-400 border-t border-gray-100 dark:border-gray-800 pt-3">
+<div class="flex items-center gap-1.5"><span class="material-symbols-outlined text-base">bed</span> <span>24 Units</span></div>
+<div class="flex items-center gap-1.5"><span class="material-symbols-outlined text-base">crop_square</span> <span>18,500 sqft</span></div>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="bg-white dark:bg-gray-900 rounded-xl border border-gray-200 dark:border-gray-800 overflow-hidden shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+<div class="relative">
+<div class="bg-center bg-no-repeat aspect-[16/10] bg-cover" data-alt="Street view of a retail storefront" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDs2SRh1wwlExQVqA_d-VjxvpvMSM9HNgJfFMkf68ruIHyMw51hr0A5cfD116X2A73XUbzYYjez7bvXVSJqikTAmM2CzyGO-1nduib15r5F4KZAFWDsCM6zQ3HH_HQE9h145p3-s7Q4IqTQXKBvFpxVBgOxLBo5TbVWfgZD56pKf72R5BKmeN4pJsku5rVzBRKH3X61_tcxoaFAuv973DbIYv2FKDXBQy-wKBKdieiedS5VXHYYinNUKRWfddKfXPExTZmtK72JdDE')"></div>
+<div class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-orange-100 text-orange-800 text-xs font-semibold">Under Contract</div>
+</div>
+<div class="p-4 space-y-3">
+<div class="flex justify-between items-start">
+<div>
+<p class="text-sm text-secondary-text dark:text-gray-400">Retail</p>
+<p class="text-xl font-bold text-primary-text dark:text-white">$1,850,000</p>
+</div>
+<button class="text-primary"><span class="material-symbols-outlined">favorite</span></button>
+</div>
+<p class="text-primary-text dark:text-gray-300">456 Market Ave, Austin, TX 78701</p>
+<div class="flex items-center gap-4 text-sm text-secondary-text dark:text-gray-400 border-t border-gray-100 dark:border-gray-800 pt-3">
+<div class="flex items-center gap-1.5"><span class="material-symbols-outlined text-base">storefront</span> <span>2 Stores</span></div>
+<div class="flex items-center gap-1.5"><span class="material-symbols-outlined text-base">crop_square</span> <span>6,200 sqft</span></div>
+</div>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="bg-white dark:bg-gray-900 rounded-xl border border-gray-200 dark:border-gray-800 overflow-hidden shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+<div class="relative">
+<div class="bg-center bg-no-repeat aspect-[16/10] bg-cover" data-alt="Modern office building exterior" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAiL6yGb8PJgJcaGkH89MncWUnCn_-QYxpXEfDc9ew-fXPnGollNTL9syW1D98O8oCWNhi4z8aXtkyP6tejn5kqaEfAnakYwbIPcRLI-i6X-hE5sLmYxVwFSgc5aaOSeqldS-Ngyk_XuO_yUeYskyPREOnnLOcFBygthbYdZ_Me4sagSBuPSLcFR6Et2e2QmZC3PYpssxeo_EDqqaRHRIr3K0PaySjbGEbeMLjgJ0op0mEQEFFWOjxC7aN6c7iaypbQ8tGXFGERd8E')"></div>
+<div class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-gray-200 text-gray-800 text-xs font-semibold">Sold</div>
+</div>
+<div class="p-4 space-y-3">
+<div class="flex justify-between items-start">
+<div>
+<p class="text-sm text-secondary-text dark:text-gray-400">Office</p>
+<p class="text-xl font-bold text-primary-text dark:text-white">$8,900,000</p>
+</div>
+<button class="text-secondary-text dark:text-gray-400 hover:text-primary"><span class="material-symbols-outlined">favorite_border</span></button>
+</div>
+<p class="text-primary-text dark:text-gray-300">789 Commerce Plaza, Miami, FL 33131</p>
+<div class="flex items-center gap-4 text-sm text-secondary-text dark:text-gray-400 border-t border-gray-100 dark:border-gray-800 pt-3">
+<div class="flex items-center gap-1.5"><span class="material-symbols-outlined text-base">apartment</span> <span>12 Floors</span></div>
+<div class="flex items-center gap-1.5"><span class="material-symbols-outlined text-base">crop_square</span> <span>45,000 sqft</span></div>
+</div>
+</div>
+</div>
+<!-- Card 4, 5, 6 (duplicates for layout) -->
+<div class="bg-white dark:bg-gray-900 rounded-xl border border-gray-200 dark:border-gray-800 overflow-hidden shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+<div class="relative">
+<div class="bg-center bg-no-repeat aspect-[16/10] bg-cover" data-alt="Large industrial warehouse exterior" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDihHCP-lLkDkA7-KpwjqUXgtVtcV4qrjmI3ZbcWO6Wy3lYXCP6Ubzra0i581S2swJI4UKajPByPhF2cR3P621iWq1uWgVpZRJqzaysxM69U47AERGqJpiJHt5kliQAcMCKyXzRZwkbMI6noVuZdhjv27Km6z5f3_TqzBG_Qx6LKI5Ufa46c2grf5BzQIcqfZkwD4WES5LoK9UKQ3fUJlIN2eIpVgMDVTBky6xv1u2Q1SVkNaHkcYIk2LcD6OX-wKoylr3QPK767HM')"></div>
+<div class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-green-100 text-green-800 text-xs font-semibold">Active</div>
+</div>
+<div class="p-4 space-y-3">
+<div class="flex justify-between items-start">
+<div>
+<p class="text-sm text-secondary-text dark:text-gray-400">Industrial</p>
+<p class="text-xl font-bold text-primary-text dark:text-white">$4,500,000</p>
+</div>
+<button class="text-secondary-text dark:text-gray-400 hover:text-primary"><span class="material-symbols-outlined">favorite_border</span></button>
+</div>
+<p class="text-primary-text dark:text-gray-300">101 Factory Rd, Chicago, IL 60607</p>
+<div class="flex items-center gap-4 text-sm text-secondary-text dark:text-gray-400 border-t border-gray-100 dark:border-gray-800 pt-3">
+<div class="flex items-center gap-1.5"><span class="material-symbols-outlined text-base">precision_manufacturing</span> <span>2 Docks</span></div>
+<div class="flex items-center gap-1.5"><span class="material-symbols-outlined text-base">crop_square</span> <span>80,000 sqft</span></div>
+</div>
+</div>
+</div>
+<div class="bg-white dark:bg-gray-900 rounded-xl border border-gray-200 dark:border-gray-800 overflow-hidden shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+<div class="relative">
+<div class="bg-center bg-no-repeat aspect-[16/10] bg-cover" data-alt="Suburban multifamily apartment complex" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDbrhfECvcHQVpgJPJuKq5lx3kQ9QezI3WTgYbl7LL4kIh-UbyMRR1DRdETH1ekEk0BK1yeFUfL5Aiv42eAk8HfQHO0VjBa9sRNZc6QSHmpeD6wfFl1oGD5hpJH3RHxMK292cyjmoRd38Tgj3WTAmRSwJoOlSp-c-hpSq2quHeFiW8tz8BQpsv0fjwjlsQ1BZfIq0KXjgsSX0In8Sq12ZRLFvOvxZWxXcOBAE59gWlmpc329Zds-4oaatVAlF4ZCId9dwUZzHDL0Bc')"></div>
+<div class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-green-100 text-green-800 text-xs font-semibold">Active</div>
+</div>
+<div class="p-4 space-y-3">
+<div class="flex justify-between items-start">
+<div>
+<p class="text-sm text-secondary-text dark:text-gray-400">Multifamily</p>
+<p class="text-xl font-bold text-primary-text dark:text-white">$2,150,000</p>
+</div>
+<button class="text-secondary-text dark:text-gray-400 hover:text-primary"><span class="material-symbols-outlined">favorite_border</span></button>
+</div>
+<p class="text-primary-text dark:text-gray-300">234 Suburbia Ln, Denver, CO 80202</p>
+<div class="flex items-center gap-4 text-sm text-secondary-text dark:text-gray-400 border-t border-gray-100 dark:border-gray-800 pt-3">
+<div class="flex items-center gap-1.5"><span class="material-symbols-outlined text-base">bed</span> <span>16 Units</span></div>
+<div class="flex items-center gap-1.5"><span class="material-symbols-outlined text-base">crop_square</span> <span>12,000 sqft</span></div>
+</div>
+</div>
+</div>
+<div class="bg-white dark:bg-gray-900 rounded-xl border border-gray-200 dark:border-gray-800 overflow-hidden shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+<div class="relative">
+<div class="bg-center bg-no-repeat aspect-[16/10] bg-cover" data-alt="Luxury retail space in a high-end mall" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDW-kQdRjyoyfZpJU4i3hcHFKfqAlICMjT-G6rCGWBg2jLYYY20DMcriVxZCHAJZr9VeP5VTKIxXguxXDiZy1D8PyIHlI__WVUHAByE4PEzMRGRAxUnIPW1Xcqom6lPlgMf0H7V775dgLBHX4rFDTUwdSIWyXOtK92dKFMctICuxfhv2VzHUVVsMQQJulMeeMeEnhYJQGavGRS6HshzD6VTUWyCmBDSzjqLlxksinwSXndnR3Mg9P_tb5sHePQush86JbnTktc0A7c')"></div>
+<div class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-green-100 text-green-800 text-xs font-semibold">Active</div>
+</div>
+<div class="p-4 space-y-3">
+<div class="flex justify-between items-start">
+<div>
+<p class="text-sm text-secondary-text dark:text-gray-400">Retail</p>
+<p class="text-xl font-bold text-primary-text dark:text-white">$975,000</p>
+</div>
+<button class="text-primary"><span class="material-symbols-outlined">favorite</span></button>
+</div>
+<p class="text-primary-text dark:text-gray-300">555 Glamour Ave, Los Angeles, CA 90210</p>
+<div class="flex items-center gap-4 text-sm text-secondary-text dark:text-gray-400 border-t border-gray-100 dark:border-gray-800 pt-3">
+<div class="flex items-center gap-1.5"><span class="material-symbols-outlined text-base">storefront</span> <span>1 Store</span></div>
+<div class="flex items-center gap-1.5"><span class="material-symbols-outlined text-base">crop_square</span> <span>2,800 sqft</span></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Pagination -->
+<div class="flex items-center justify-center mt-10">
+<nav aria-label="Pagination" class="flex items-center gap-2">
+<a class="inline-flex items-center justify-center size-9 rounded-lg border border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-800 text-secondary-text dark:text-gray-400 hover:bg-gray-50 dark:hover:bg-gray-700" href="#">
+<span class="material-symbols-outlined text-xl">chevron_left</span>
+</a>
+<a class="inline-flex items-center justify-center size-9 rounded-lg border border-primary bg-primary text-white font-medium" href="#">1</a>
+<a class="inline-flex items-center justify-center size-9 rounded-lg border border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-800 text-secondary-text dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-gray-700" href="#">2</a>
+<a class="inline-flex items-center justify-center size-9 rounded-lg border border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-800 text-secondary-text dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-gray-700" href="#">3</a>
+<span class="inline-flex items-center justify-center size-9 text-secondary-text dark:text-gray-300">...</span>
+<a class="inline-flex items-center justify-center size-9 rounded-lg border border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-800 text-secondary-text dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-gray-700" href="#">8</a>
+<a class="inline-flex items-center justify-center size-9 rounded-lg border border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-800 text-secondary-text dark:text-gray-400 hover:bg-gray-50 dark:hover:bg-gray-700" href="#">
+<span class="material-symbols-outlined text-xl">chevron_right</span>
+</a>
+</nav>
+</div>
+</div>
+</div>
+</main>
+</div>
+</body></html>

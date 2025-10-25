@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>OffMarketXchange - Premier Off-Market Property Exchange</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#2563EB",
+                        "background-light": "#FFFFFF",
+                        "background-dark": "#111827",
+                        "text-light": "#111827",
+                        "text-dark": "#F3F4F6",
+                        "text-secondary-light": "#6B7280",
+                        "text-secondary-dark": "#9CA3AF",
+                        "border-light": "#F3F4F6",
+                        "border-dark": "#374151"
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-text-light dark:text-text-dark">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<!-- TopNavBar Component -->
+<header class="sticky top-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm border-b border-border-light dark:border-border-dark" aria-label="Main header de navegación">
+<div class="mx-auto flex max-w-7xl items-center justify-between whitespace-nowrap px-4 sm:px-6 lg:px-8 py-3">
+<div class="flex items-center gap-8">
+<div class="flex items-center gap-2 text-text-light dark:text-text-dark">
+<svg class="h-8 w-8 text-primary" fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M39.475 21.6262C40.358 21.4363 40.6863 21.5589 40.7581 21.5934C40.7876 21.655 40.8547 21.857 40.8082 22.3336C40.7408 23.0255 40.4502 24.0046 39.8572 25.2301C38.6799 27.6631 36.5085 30.6631 33.5858 33.5858C30.6631 36.5085 27.6632 38.6799 25.2301 39.8572C24.0046 40.4502 23.0255 40.7407 22.3336 40.8082C21.8571 40.8547 21.6551 40.7875 21.5934 40.7581C21.5589 40.6863 21.4363 40.358 21.6262 39.475C21.8562 38.4054 22.4689 36.9657 23.5038 35.2817C24.7575 33.2417 26.5497 30.9744 28.7621 28.762C30.9744 26.5497 33.2417 24.7574 35.2817 23.5037C36.9657 22.4689 38.4054 21.8562 39.475 21.6262ZM4.41189 29.2403L18.7597 43.5881C19.8813 44.7097 21.4027 44.9179 22.7217 44.7893C24.0585 44.659 25.5148 44.1631 26.9723 43.4579C29.9052 42.0387 33.2618 39.5667 36.4142 36.4142C39.5667 33.2618 42.0387 29.9052 43.4579 26.9723C44.1631 25.5148 44.659 24.0585 44.7893 22.7217C44.9179 21.4027 44.7097 19.8813 43.5881 18.7597L29.2403 4.41187C27.8527 3.02428 25.8765 3.02573 24.2861 3.36776C22.6081 3.72863 20.7334 4.58419 18.8396 5.74801C16.4978 7.18716 13.9881 9.18353 11.5858 11.5858C9.18354 13.988 7.18717 16.4978 5.74802 18.8396C4.58421 20.7334 3.72865 22.6081 3.36778 24.2861C3.02574 25.8765 3.02429 27.8527 4.41189 29.2403Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+<h2 class="text-xl font-bold leading-tight tracking-[-0.015em]">OffMarketXchange</h2>
+</div>
+<nav class="hidden md:flex items-center gap-9">
+<a class="text-sm font-medium leading-normal hover:text-primary" href="#">Properties</a>
+<a class="text-sm font-medium leading-normal hover:text-primary" href="#">About</a>
+<a class="text-sm font-medium leading-normal hover:text-primary" href="#">Pricing</a>
+</nav>
+</div>
+<div class="flex flex-1 justify-end items-center gap-4">
+<label class="hidden lg:flex flex-col min-w-40 !h-10 max-w-64">
+<div class="flex w-full flex-1 items-stretch rounded-lg h-full bg-border-light dark:bg-border-dark">
+<div class="text-text-secondary-light dark:text-text-secondary-dark flex items-center justify-center pl-3">
+<span class="material-symbols-outlined">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-text-light dark:text-text-dark focus:outline-0 focus:ring-0 border-none bg-transparent h-full placeholder:text-text-secondary-light dark:placeholder:text-text-secondary-dark pl-2 text-base font-normal leading-normal" placeholder="Search..." value=""/>
+</div>
+</label>
+<div class="flex gap-2">
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-border-light dark:bg-border-dark text-text-light dark:text-text-dark text-sm font-bold leading-normal tracking-[0.015em] hover:bg-opacity-80">
+<span class="truncate">Log In</span>
+</button>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] hover:bg-opacity-90">
+<span class="truncate">Sign Up</span>
+</button>
+</div>
+</div>
+</div>
+</header>
+<main class="flex flex-col items-center">
+<div class="w-full max-w-7xl px-4 sm:px-6 lg:px-8">
+<!-- HeroSection Component -->
+<div class="my-10 @container">
+<div class="@[480px]:p-0">
+<div class="flex min-h-[480px] flex-col gap-6 bg-cover bg-center bg-no-repeat @[480px]:gap-8 rounded-xl items-start justify-end px-6 pb-10 @[480px]:px-10" data-alt="Modern high-rise buildings at dusk" style='background-image: linear-gradient(rgba(0, 0, 0, 0.2) 0%, rgba(0, 0, 0, 0.6) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuBs4IQOiGOr_Y6HMXAjpv-40rC3wukR72HPDCkMfyoVzzcB3D7-2nlgqofcbfUKQJUTejnRQWWg4oM3P99E2ZBs24exohe9mzjNixCLUNEvyrH5wADnYhNW9f9JrLVj4m-S3Ob_JC1JfD_wio_pCqR0MbI9Gtd6Z98NYp3Dndei6sY1ZamsI7-E3qqiXI9JpnmukybEQ6aDKoSnDhw5CQNbWWPvabAe8MccpdBG0af6r1ZhaxWY8OqqptHoctPvVYt_d6EltQNgV38");'>
+<div class="flex flex-col gap-4 text-left max-w-3xl">
+<h1 class="text-white text-4xl font-black leading-tight tracking-[-0.033em] @[480px]:text-5xl @[480px]:font-black @[480px]:leading-tight @[480px]:tracking-[-0.033em]">
+                                        The Premier Off-Market Property Exchange for Professionals
+                                    </h1>
+<h2 class="text-gray-200 text-base font-normal leading-normal @[480px]:text-lg @[480px]:font-normal @[480px]:leading-normal">
+                                        Gain access to exclusive listings and powerful tools designed for the modern real estate professional.
+                                    </h2>
+</div>
+<div class="flex-wrap gap-3 flex">
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 @[480px]:h-12 @[480px]:px-5 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] @[480px]:text-base @[480px]:font-bold @[480px]:leading-normal @[480px]:tracking-[0.015em] hover:bg-opacity-90">
+<span class="truncate">View Properties</span>
+</button>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 @[480px]:h-12 @[480px]:px-5 bg-background-light dark:bg-border-dark text-text-light dark:text-text-dark text-sm font-bold leading-normal tracking-[0.015em] @[480px]:text-base @[480px]:font-bold @[480px]:leading-normal @[480px]:tracking-[0.015em] hover:bg-opacity-80">
+<span class="truncate">Tour Now</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Featured Properties Section -->
+<section class="py-10" aria-label="Propiedades destacadas">
+<h2 class="text-text-light dark:text-text-dark text-2xl font-bold leading-tight tracking-[-0.015em] px-0 pb-5 pt-5">Featured Off-Market Properties</h2>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+<div class="flex flex-col gap-3 group">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-lg overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" data-alt="Modern suburban house with a large lawn" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBlZ3K4UJN2SxxOXeR1gtlph_m6f7c8k-Isw2wjtYgoQ6nG9WZefLIW4XtoV5AfAfzVQt2Yv4Frep1bu8e92dZXLrUEP5zAhNiptPvbHL02XvrTUUElJVxjWh0zG6hiWEu7gUKSsjgrHIIz2-7zhgR00i2kuPa0qZRFIFNPTMwkZAZlZEtgQ0-23sukNFtmq1JXyZjYuT8Ef0gyRPGf8mcD21hYiDCYg8kiXqE2EbiN8YXhy8Ia7D2yYPFhDa_ZpoieFOELC8fK8-Y"/>
+</div>
+<div>
+<p class="text-text-light dark:text-text-dark text-lg font-medium leading-normal">Luxury Residential Complex</p>
+<p class="text-text-secondary-light dark:text-text-secondary-dark text-sm font-normal leading-normal">Miami, FL | Multi-Family | 120 Units</p>
+<a class="text-primary text-sm font-medium leading-normal mt-1 inline-block" href="#">View Details</a>
+</div>
+</div>
+<div class="flex flex-col gap-3 group">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-lg overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" data-alt="Luxury home with a swimming pool" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAUNicyC6Nw9H-R0Kd7z5M0mKlkrZSBE1aqML6kiqo_yMq4R6EWGaYo9ciQVy2kzXHg7yIDN6EW7Lc4oYpTK6DUGNziuvGEE-tQ0mKoU_-SDWdHYwVrWxBauG99yhs2bqe1c-FdBbrf6R1rSdLtieX7dY0L4tn1SLnSGR_xba05ggNjTS_1SHMg9auuFZsGQnB05jKe9miO9xy9Tqif26dpXd2Shu9MDb3NVbcqX9UilYw0hWWqhh4us4n-t1SY1vf_GXFAcwqL0zw"/>
+</div>
+<div>
+<p class="text-text-light dark:text-text-dark text-lg font-medium leading-normal">Downtown Commercial Hub</p>
+<p class="text-text-secondary-light dark:text-text-secondary-dark text-sm font-normal leading-normal">New York, NY | Commercial | 50,000 sqft</p>
+<a class="text-primary text-sm font-medium leading-normal mt-1 inline-block" href="#">View Details</a>
+</div>
+</div>
+<div class="flex flex-col gap-3 group">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-lg overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" data-alt="Colorful houses in a row on a sunny day" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAtdDWyGS7TaKyIr9qL2YfyBXv4QQZh3iOlSsAgTxGCKQAVe862eByDJfSlCGM-zr2IGhg83sfT3prAh2H78MyxHSxcagabBeixU3uDSsuY-3TRGqDYfXTfcDPhim-2MhB1DWn_qDjPbAcPpQixpzQqHhQNBAJE5FNtcx2VEnQM0RPw7Axaxhcr6rxloqgV5yS8y80AF3YLXINvIS9jvlRXe8gUfV_MzpLpxZV-04219y9szFCdUTr0cqycaWQVuHRDQcMII7Loop0"/>
+</div>
+<div>
+<p class="text-text-light dark:text-text-dark text-lg font-medium leading-normal">Logistics &amp; Distribution Center</p>
+<p class="text-text-secondary-light dark:text-text-secondary-dark text-sm font-normal leading-normal">Houston, TX | Industrial | 250,000 sqft</p>
+<a class="text-primary text-sm font-medium leading-normal mt-1 inline-block" href="#">View Details</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Business Advantages Section -->
+<section class="py-10">
+<div class="flex flex-col gap-10 @container">
+<div class="flex flex-col gap-4">
+<h1 class="text-text-light dark:text-text-dark tracking-light text-3xl font-bold leading-tight @[480px]:text-4xl @[480px]:font-black @[480px]:leading-tight @[480px]:tracking-[-0.033em] max-w-[720px]">
+                                    Unlock Your Business Advantage
+                                </h1>
+<p class="text-text-secondary-light dark:text-text-secondary-dark text-base font-normal leading-normal max-w-[720px]">
+                                    Leverage our powerful platform to find exclusive opportunities and streamline your workflow.
+                                </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<div class="flex flex-1 gap-4 rounded-lg border border-border-light dark:border-border-dark bg-background-light dark:bg-background-dark p-6 flex-col">
+<div class="text-primary">
+<span class="material-symbols-outlined !text-3xl">star</span>
+</div>
+<div class="flex flex-col gap-1">
+<h2 class="text-text-light dark:text-text-dark text-lg font-bold leading-tight">Exclusive Listings</h2>
+<p class="text-text-secondary-light dark:text-text-secondary-dark text-sm font-normal leading-normal">Access a curated inventory of off-market properties not available anywhere else.</p>
+</div>
+</div>
+<div class="flex flex-1 gap-4 rounded-lg border border-border-light dark:border-border-dark bg-background-light dark:bg-background-dark p-6 flex-col">
+<div class="text-primary">
+<span class="material-symbols-outlined !text-3xl">hub</span>
+</div>
+<div class="flex flex-col gap-1">
+<h2 class="text-text-light dark:text-text-dark text-lg font-bold leading-tight">Seamless Integration</h2>
+<p class="text-text-secondary-light dark:text-text-secondary-dark text-sm font-normal leading-normal">Integrate with your existing tools and systems through our robust API for brokerages.</p>
+</div>
+</div>
+<div class="flex flex-1 gap-4 rounded-lg border border-border-light dark:border-border-dark bg-background-light dark:bg-background-dark p-6 flex-col">
+<div class="text-primary">
+<span class="material-symbols-outlined !text-3xl">monitoring</span>
+</div>
+<div class="flex flex-col gap-1">
+<h2 class="text-text-light dark:text-text-dark text-lg font-bold leading-tight">Powerful Insights</h2>
+<p class="text-text-secondary-light dark:text-text-secondary-dark text-sm font-normal leading-normal">Utilize market data and analytics to make informed investment decisions.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+</main>
+<!-- Footer Component -->
+<footer class="bg-border-light dark:bg-gray-900 mt-20">
+<div class="mx-auto w-full max-w-7xl p-4 py-6 lg:py-8">
+<div class="md:flex md:justify-between">
+<div class="mb-6 md:mb-0 max-w-sm">
+<a class="flex items-center" href="#">
+<svg class="h-8 w-8 text-primary mr-2" fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M39.475 21.6262C40.358 21.4363 40.6863 21.5589 40.7581 21.5934C40.7876 21.655 40.8547 21.857 40.8082 22.3336C40.7408 23.0255 40.4502 24.0046 39.8572 25.2301C38.6799 27.6631 36.5085 30.6631 33.5858 33.5858C30.6631 36.5085 27.6632 38.6799 25.2301 39.8572C24.0046 40.4502 23.0255 40.7407 22.3336 40.8082C21.8571 40.8547 21.6551 40.7875 21.5934 40.7581C21.5589 40.6863 21.4363 40.358 21.6262 39.475C21.8562 38.4054 22.4689 36.9657 23.5038 35.2817C24.7575 33.2417 26.5497 30.9744 28.7621 28.762C30.9744 26.5497 33.2417 24.7574 35.2817 23.5037C36.9657 22.4689 38.4054 21.8562 39.475 21.6262ZM4.41189 29.2403L18.7597 43.5881C19.8813 44.7097 21.4027 44.9179 22.7217 44.7893C24.0585 44.659 25.5148 44.1631 26.9723 43.4579C29.9052 42.0387 33.2618 39.5667 36.4142 36.4142C39.5667 33.2618 42.0387 29.9052 43.4579 26.9723C44.1631 25.5148 44.659 24.0585 44.7893 22.7217C44.9179 21.4027 44.7097 19.8813 43.5881 18.7597L29.2403 4.41187C27.8527 3.02428 25.8765 3.02573 24.2861 3.36776C22.6081 3.72863 20.7334 4.58419 18.8396 5.74801C16.4978 7.18716 13.9881 9.18353 11.5858 11.5858C9.18354 13.988 7.18717 16.4978 5.74802 18.8396C4.58421 20.7334 3.72865 22.6081 3.36778 24.2861C3.02574 25.8765 3.02429 27.8527 4.41189 29.2403Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+<span class="self-center text-2xl font-semibold whitespace-nowrap text-text-light dark:text-text-dark">OffMarketXchange</span>
+</a>
+<p class="mt-4 text-text-secondary-light dark:text-text-secondary-dark text-sm">Connecting real estate professionals with exclusive off-market opportunities. Efficiency, insight, and advantage in one platform.</p>
+</div>
+<div class="grid grid-cols-2 gap-8 sm:gap-6 sm:grid-cols-3">
+<div>
+<h2 class="mb-6 text-sm font-semibold uppercase text-text-light dark:text-text-dark">Company</h2>
+<ul class="text-text-secondary-light dark:text-text-secondary-dark font-medium">
+<li class="mb-4"><a class="hover:underline" href="#">About</a></li>
+<li><a class="hover:underline" href="#">Careers</a></li>
+</ul>
+</div>
+<div>
+<h2 class="mb-6 text-sm font-semibold uppercase text-text-light dark:text-text-dark">Resources</h2>
+<ul class="text-text-secondary-light dark:text-text-secondary-dark font-medium">
+<li class="mb-4"><a class="hover:underline" href="#">Blog</a></li>
+<li><a class="hover:underline" href="#">Help Center</a></li>
+</ul>
+</div>
+<div>
+<h2 class="mb-6 text-sm font-semibold uppercase text-text-light dark:text-text-dark">Legal</h2>
+<ul class="text-text-secondary-light dark:text-text-secondary-dark font-medium">
+<li class="mb-4"><a class="hover:underline" href="#">Privacy Policy</a></li>
+<li><a class="hover:underline" href="#">Terms &amp; Conditions</a></li>
+</ul>
+</div>
+</div>
+</div>
+<hr class="my-6 border-gray-300 sm:mx-auto dark:border-gray-700 lg:my-8"/>
+<div class="sm:flex sm:items-center sm:justify-between">
+<span class="text-sm text-text-secondary-light sm:text-center dark:text-text-secondary-dark">© 2023 <a class="hover:underline" href="#">OffMarketXchange™</a>. All Rights Reserved.</span>
+<div class="flex mt-4 sm:justify-center sm:mt-0">
+<!-- Social media icons would go here -->
+</div>
+</div>
+</div>
+</footer>
+</div>
+</div>
+</body></html>
