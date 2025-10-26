@@ -11,7 +11,7 @@ This is a Next.js 15 application for a professional off-market property exchange
 
 ## Recent Changes
 
-### October 26, 2025 - OffMarketXchange Frontend Development Started
+### October 26, 2025 - Base Components & Landing Page Complete
 - **Theme Configuration:**
   - Configured custom color palette (Primary: #2563EB, background, text, borders for light/dark modes)
   - Set up Inter font as the primary typeface (400, 500, 600, 700, 900 weights)
@@ -23,6 +23,20 @@ This is a Next.js 15 application for a professional off-market property exchange
   - Added TypeScript interfaces for Property, Agent, User, and FilterOptions
   - Created mock data for properties to simulate API responses
   - Created MaterialSymbols.tsx client component for dynamic icon loading
+
+- **Reusable Components:**
+  - **Header/Navbar** (`src/components/layout/Header.tsx`): Sticky navigation with logo, nav links (Properties, About, Pricing), search bar, and auth buttons (Log In, Sign Up)
+  - **Footer** (`src/components/layout/Footer.tsx`): Brand info + 3 columns of links (Company, Resources, Legal)
+  - **Badge** (`src/components/ui/badge.tsx`): Versatile badge component with 6 variants (default, secondary, destructive, outline, success, warning)
+  - **Input** (`src/components/ui/input.tsx`): Reusable input component with optional icon support
+  - **Button** (`src/components/ui/button.tsx`): Pre-existing shadcn/ui button component
+  - **Card** (`src/components/ui/card.tsx`): Pre-existing shadcn/ui card component
+
+- **Landing Page Implementation:**
+  - Hero section with background image overlay and CTA buttons
+  - Featured properties grid (3 columns on desktop, responsive)
+  - Business advantages section with Material Symbols icons (star, hub, monitoring)
+  - Uses custom design tokens and follows design reference from `docs/stitch_home_landing_page`
 
 ### October 26, 2025 - Vercel to Replit Migration
 - Configured Next.js dev and start scripts to bind to port 5000 and host 0.0.0.0 for Replit compatibility
