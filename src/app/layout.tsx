@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import { MaterialSymbols } from "@/components/MaterialSymbols";
+import { Header } from "@/components/layout/Header";
+import { Footer } from "@/components/layout/Footer";
 import "./globals.css";
 
 const inter = Inter({
@@ -24,7 +26,15 @@ export default function RootLayout({
     <html lang="en" className="light">
       <body className={`${inter.variable} antialiased`}>
         <MaterialSymbols />
-        {children}
+        <div className="relative flex h-auto min-h-screen w-full flex-col">
+          <div className="layout-container flex h-full grow flex-col">
+            <Header />
+            <main className="flex flex-col items-center flex-1">
+              {children}
+            </main>
+            <Footer />
+          </div>
+        </div>
       </body>
     </html>
   );
