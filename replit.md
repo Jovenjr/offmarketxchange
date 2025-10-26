@@ -11,6 +11,19 @@ This is a Next.js 15 application for a professional off-market property exchange
 
 ## Recent Changes
 
+### October 26, 2025 - OffMarketXchange Frontend Development Started
+- **Theme Configuration:**
+  - Configured custom color palette (Primary: #2563EB, background, text, borders for light/dark modes)
+  - Set up Inter font as the primary typeface (400, 500, 600, 700, 900 weights)
+  - Added Material Symbols Outlined icons via client-side loader to avoid SSR hydration issues
+  - Configured Tailwind CSS 4.x theme with custom design tokens in globals.css
+
+- **Project Structure:**
+  - Created organized folder structure: `src/components/layout`, `src/types`, `src/data`
+  - Added TypeScript interfaces for Property, Agent, User, and FilterOptions
+  - Created mock data for properties to simulate API responses
+  - Created MaterialSymbols.tsx client component for dynamic icon loading
+
 ### October 26, 2025 - Vercel to Replit Migration
 - Configured Next.js dev and start scripts to bind to port 5000 and host 0.0.0.0 for Replit compatibility
 - Updated next.config.ts with proper build settings
@@ -28,22 +41,28 @@ This is a Next.js 15 application for a professional off-market property exchange
 ├── src/
 │   ├── app/
 │   │   ├── page.tsx          # Home/landing page
-│   │   ├── layout.tsx         # Root layout
-│   │   └── globals.css        # Global styles
+│   │   ├── layout.tsx         # Root layout with Inter font & Material Icons
+│   │   └── globals.css        # Global styles with custom theme
 │   ├── components/
+│   │   ├── layout/            # Layout components (navbar, footer, sidebar)
 │   │   ├── ui/
 │   │   │   ├── button.tsx     # Button component
 │   │   │   └── card.tsx       # Card component
-│   │   ├── Header.tsx         # Header component
-│   │   └── Footer.tsx         # Footer component
-│   └── lib/
-│       └── utils.ts           # Utility functions
+│   │   ├── Header.tsx         # Application header
+│   │   └── Footer.tsx         # Application footer
+│   ├── lib/
+│   │   └── utils.ts           # Utility functions
+│   ├── types/
+│   │   └── index.ts           # TypeScript interfaces (Property, Agent, etc.)
+│   └── data/
+│       └── mock-properties.ts # Mock data for development
 ├── docs/                      # Extensive project documentation
+│   └── stitch_home_landing_page/ # HTML design references
 ├── public/                    # Static assets
 ├── package.json
 ├── next.config.ts
 ├── tsconfig.json
-└── tailwind config files
+└── replit.md                  # This file
 ```
 
 ## Dependencies
@@ -80,8 +99,25 @@ Extensive documentation is available in the `docs/` directory covering:
 - Deployment guides
 - And more
 
+## Design System
+- **Primary Color**: #2563EB (Blue)
+- **Font**: Inter (400, 500, 600, 700, 900 weights)
+- **Icons**: Material Symbols Outlined
+- **CSS Framework**: Tailwind CSS 4.x
+- **Components**: Building custom components based on designs in `docs/stitch_home_landing_page/`
+
+## Planned Pages
+Based on design references, the following pages will be implemented:
+1. **Landing Page** - Hero section with featured properties
+2. **Property Listings** - Grid/map view with advanced filters
+3. **Property Details** - Full property information with gallery and map
+4. **Agent Profile** - Public agent profile with featured listings
+5. **Advanced Search** - Comprehensive search with multiple filters
+6. **Admin Dashboard** - Metrics, charts, and management tools
+
 ## Notes
-- The application is currently displaying a landing page for an off-market property exchange platform
-- Components use Tailwind CSS for styling
-- The project appears to be designed for a larger system with multiple microservices (see docs)
-- Current implementation is frontend-only; backend services are documented but not yet implemented
+- The application is currently in active development for OffMarketXchange.com
+- Components use Tailwind CSS 4.x for styling with a custom design system
+- The project is designed for a larger system with multiple microservices (see `docs/` folder)
+- Current implementation is frontend-only; backend API is being developed separately
+- Mock data is used for development until API integration
