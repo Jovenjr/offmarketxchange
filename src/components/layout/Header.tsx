@@ -46,6 +46,12 @@ export function Header() {
             >
               Pricing
             </Link>
+            <Link
+              href="/admin/dashboard"
+              className="text-sm font-medium leading-normal hover:text-primary transition-colors border border-primary px-3 py-1 rounded-lg"
+            >
+              Admin
+            </Link>
           </nav>
         </div>
 

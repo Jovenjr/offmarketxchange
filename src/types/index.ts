@@ -6,19 +6,34 @@ export interface Property {
   state: string;
   zipCode: string;
   price: number;
-  type: 'Commercial' | 'Residential' | 'Industrial' | 'Multi-Family' | 'Retail' | 'Office';
-  status: 'Active' | 'Under Contract' | 'Sold' | 'Off-Market';
+  type?: 'commercial' | 'residential' | 'industrial' | 'multi-family' | 'retail' | 'office';
+  status: 'active' | 'under_contract' | 'sold' | 'off_market' | 'new_listing' | 'verified' | 'under_offer';
   beds?: number;
   baths?: number;
-  sqft: number;
+  sqft?: number;
   units?: number;
   yearBuilt?: number;
-  description: string;
-  features: string[];
-  images: string[];
-  agent: Agent;
-  rating?: number;
+  description?: string;
+  features?: string[];
+  images?: string[];
+  image: string;
+  agent?: Agent;
+  rating: number;
   verified?: boolean;
+}
+
+export interface PropertiesData {
+  properties: Property[];
+  totalProperties: number;
+  filters: {
+    priceRange: {
+      min: number;
+      max: number;
+    };
+    propertyTypes: string[];
+    bedsOptions: string[];
+    bathsOptions: string[];
+  };
 }
 
 export interface Agent {
